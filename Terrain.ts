@@ -13,18 +13,18 @@ export interface ITerrain extends IDataObject {
 }
 
 export class Terrain extends DataObject implements ITerrain {
-  #ruleRegistry: RuleRegistry;
+  private _ruleRegistry: RuleRegistry;
 
   constructor(ruleRegistry: RuleRegistry = ruleRegistryInstance) {
     super();
 
-    this.#ruleRegistry = ruleRegistry;
+    this._ruleRegistry = ruleRegistry;
 
-    this.#ruleRegistry.process(Created, this);
+    this._ruleRegistry.process(Created, this);
   }
 
   clone(): Terrain {
-    const clone = new (<typeof Terrain>this.constructor)(this.#ruleRegistry);
+    const clone = new (<typeof Terrain>this.constructor)(this._ruleRegistry);
 
     // TODO: make a `Cloned` `Rule` to handle cloning features
     // clone

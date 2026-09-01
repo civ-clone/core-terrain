@@ -7,7 +7,7 @@ export interface ITerrain extends IDataObject {
   clone(): Terrain;
 }
 export declare class Terrain extends DataObject implements ITerrain {
-  #private;
+  private _ruleRegistry;
   constructor(ruleRegistry?: RuleRegistry);
   clone(): Terrain;
 }
