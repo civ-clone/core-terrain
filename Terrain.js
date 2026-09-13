@@ -24,5 +24,6 @@ class Terrain extends DataObject_1.DataObject {
     }
 }
 exports.Terrain = Terrain;
+Terrain.transient = ['_ruleRegistry'];
 exports.default = Terrain;
 //# sourceMappingURL=Terrain.js.map

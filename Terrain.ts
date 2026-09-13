@@ -13,6 +13,7 @@ export interface ITerrain extends IDataObject {
 }
 
 export class Terrain extends DataObject implements ITerrain {
+  static readonly transient = ['_ruleRegistry'];
   private _ruleRegistry: RuleRegistry;
 
   constructor(ruleRegistry: RuleRegistry = ruleRegistryInstance) {
